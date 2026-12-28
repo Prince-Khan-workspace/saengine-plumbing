@@ -778,7 +778,7 @@ def tankSize(ctx: FeatureContext, values: dict) -> dict:
     from saengine.library.bim import BuildingModel
     from saengine.library.mep import MepModel
     from saengine.plumbing import rainwater
-    from saengine.plumbing.building import Building
+    from saengine.services.building import Building
 
     if ctx.root is not None:
         raw_mep = ctx.raw("mep")

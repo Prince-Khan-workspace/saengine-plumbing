@@ -212,7 +212,7 @@ def pipe_materials(ctx, v):
 def fixture_units(ctx, v):
     from types import SimpleNamespace
 
-    from saengine.plumbing.demand import FIXTURES, supply_units
+    from saengine.services.plumbing_demand import FIXTURES, supply_units
 
     data = {k: 0 for k in FIXTURES}
     data[v["fixture"]] = int(v["count"])
@@ -571,7 +571,7 @@ def pump_head_estimate(ctx, v):
     requires_project=False,
 )
 def water_closet_flow(ctx, v):
-    from saengine.plumbing.demand import hunter_flow
+    from saengine.services.plumbing_demand import hunter_flow
 
     units = v["count"] * (2.5 if v["flushValves"] else 2.0)
     flow = hunter_flow(units, v["flushValves"])
