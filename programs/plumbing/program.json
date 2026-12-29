@@ -1,0 +1,88 @@
+{
+	"id": "plumbing",
+	"name": "SAEngine Plumbing",
+	"version": "0.1.0",
+	"product": {
+		"nameShort": "SAEngine Plumbing",
+		"nameLong": "SAEngine Plumbing",
+		"applicationName": "saengine-plumbing",
+		"dataFolderName": ".saengine-plumbing",
+		"sharedDataFolderName": ".saengine-plumbing-shared",
+		"serverApplicationName": "saengine-plumbing-server",
+		"serverDataFolderName": ".saengine-plumbing-server",
+		"tunnelApplicationName": "saengine-plumbing-tunnel",
+		"urlProtocol": "saengine-plumbing",
+		"win32MutexName": "saengine-plumbing",
+		"win32DirName": "SAEngine Plumbing",
+		"win32NameVersion": "SAEngine Plumbing",
+		"win32RegValueName": "SAEnginePlumbing",
+		"win32AppUserModelId": "SAEngine.Plumbing",
+		"win32ShellNameShort": "SAEngine Plumbing",
+		"win32TunnelServiceMutex": "saengine-plumbing-tunnelservice",
+		"win32TunnelMutex": "saengine-plumbing-tunnel",
+		"win32x64AppId": "{{537C3790-2577-4507-AB7A-46AD3EE95B6B}",
+		"win32arm64AppId": "{{84DACE39-DE78-4E9E-BB1A-7014E1DAE505}",
+		"win32x64UserAppId": "{{0A723567-FE7A-4EC1-90D9-0E457A78949F}",
+		"win32arm64UserAppId": "{{915AD20C-D097-4411-B748-B848A954E510}",
+		"darwinBundleIdentifier": "org.saengine.plumbing",
+		"linuxDesktopName": "org.saengine.SAEnginePlumbing",
+		"linuxIconName": "saengine-plumbing",
+		"licenseUrl": "https://github.com/Prince-Khan-workspace/saengine-plumbing/blob/main/LICENSE",
+		"serverLicenseUrl": "https://github.com/Prince-Khan-workspace/saengine-plumbing/blob/main/LICENSE",
+		"reportIssueUrl": "https://github.com/Prince-Khan-workspace/saengine-plumbing/issues/new",
+		"saengineProgram": {
+			"id": "plumbing",
+			"name": "SAEngine Plumbing",
+			"parts": [],
+			"homePart": "mep",
+			"mayEdit": {
+				"mep": ["plumbing", "storyUses", "openings"]
+			}
+		},
+		"saengineUpdate": {
+			"releasesUrl": "https://api.github.com/repos/Prince-Khan-workspace/saengine-plumbing/releases?per_page=20",
+			"setupName": "SAEngine-Plumbing"
+		},
+		"saengineSetup": {
+			"homeUrl": "https://github.com/Prince-Khan-workspace/saengine-plumbing",
+			"fileTypes": false
+		}
+	},
+	"python": {
+		"project": "pyproject.toml",
+		"modules": [
+			"saengine.rpc.server",
+			"saengine.rpc.shared",
+			"saengine.rpc.programs.plumbing",
+			"saengine.store.service",
+			"saengine.library.mep",
+			"saengine.plumbing",
+			"saengine.plumbing.tanks",
+			"opensees_studio.core",
+			"pydantic",
+			"pygls",
+			"numpy",
+			"shapely",
+			"pyproj",
+			"dulwich",
+			"wntr",
+			"networkx",
+			"openseespy.opensees",
+			"h5py"
+		]
+	},
+	"viewers": [],
+	"extensions": [
+		"configuration-editing",
+		"json",
+		"json-language-features",
+		"markdown-basics",
+		"markdown-language-features",
+		"media-preview",
+		"saengine-language-pack-bn",
+		"search-result",
+		"theme-defaults",
+		"theme-saengine",
+		"theme-seti"
+	]
+}
